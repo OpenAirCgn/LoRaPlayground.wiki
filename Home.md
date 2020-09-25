@@ -24,5 +24,5 @@ LMIC is "LoRaWAN MAC in C", abandonware by IBM. Some mirrors:
 
 * [Semtech's SX1276-7-8-9 datasheet](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) and [Errata](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R000000HSPv/sqi9xX0gs6hgzl2LoPwCK0TS9GDPlMwsXmcNzJCMHjw)
 * HopeRF's [RFM95W page](http://www.hoperf.com/modules/lora/RFM95.html) which is apparently a rebadged SX1276. 
-* [RFM95W datasheet](file:///home/a2800276/Downloads/RFM95W-V2.0.pdf)
+* [RFM95W datasheet](http://www.hoperf.com/data/upload/portal/20190801/RFM95W-V2.0.pdf)
 * [LoRaWAN Specification](https://lora-alliance.org/resource-hub/lorawanr-specification-v103)
