@@ -22,7 +22,9 @@ LMIC is "LoRaWAN MAC in C", abandonware by IBM. Some mirrors:
 
 # Further Reading
 
-* [Semtech's SX1276-7-8-9 datasheet](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) and [Errata](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R000000HSPv/sqi9xX0gs6hgzl2LoPwCK0TS9GDPlMwsXmcNzJCMHjw)
-* HopeRF's [RFM95W page](http://www.hoperf.com/modules/lora/RFM95.html) which is apparently a rebadged SX1276. 
-* [RFM95W datasheet](http://www.hoperf.com/data/upload/portal/20190801/RFM95W-V2.0.pdf)
-* [LoRaWAN Specification](https://lora-alliance.org/resource-hub/lorawanr-specification-v103)
+* [Semtech's SX1276-7-8-9 datasheet](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) ([mirror](https://github.com/OpenAirCgn/LoRaPlayground/blob/master/library/DS_SX1276-7-8-9_W_APP_V7.pdf)) and [Errata](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R000000HSPv/sqi9xX0gs6hgzl2LoPwCK0TS9GDPlMwsXmcNzJCMHjw) ([mirror](https://github.com/OpenAirCgn/LoRaPlayground/blob/master/library/SX1276_77_8_ErrataNote_1.1_STD.pdf))
+* HopeRF's [RFM95W page](http://www.hoperf.com/modules/lora/RFM95.html) which is apparently a rebadged SX1276. Home of the [RFM95W datasheet](http://www.hoperf.com/data/upload/portal/20190801/RFM95W-V2.0.pdf) ([mirror](https://github.com/OpenAirCgn/LoRaPlayground/blob/master/library/RFM95W-V2.0.pdf))
+* [LoRaWAN Specification](https://lora-alliance.org/resource-hub/lorawanr-specification-v103) ([mirror](https://github.com/OpenAirCgn/LoRaPlayground/blob/master/library/lorawan1.0.3.pdf)) 
+* A decent [technical introduction](https://www.link-labs.com/blog/what-is-lora) to LoRa, making it clear that LoRa and LoRaWAN are two distinct things ...
+* Mirror of  Semtech's ["AN1200.22 LoRa™ Modulation Basics"](https://github.com/OpenAirCgn/LoRaPlayground/blob/master/library/an1200.22.pdf) application note.
+* The (main?) [patent](https://patents.google.com/patent/US7791415) ([mirror](https://github.com/OpenAirCgn/LoRaPlayground/blob/master/library/US7791415.pdf)) for LoRa physical layer chirps
