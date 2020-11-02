@@ -12,7 +12,8 @@
 LMIC is "LoRaWAN MAC in C", abandonware by IBM. Some mirrors:
 
 * [ESP8266 and Arduino (Atmega 328) port](https://github.com/things4u/LoRa-LMIC-1.51) v1.51
-* solidly documented [Ardunio port](https://github.com/matthijskooijman/arduino-lmic) v1.5...
+* Matthijs Kooijman's solidly documented [Ardunio port](https://github.com/matthijskooijman/arduino-lmic) v1.5... (deprecated)
+* MCCI Catena's [further development](https://github.com/mcci-catena/arduino-lmic) of Kooijman's port, far off from last published LMIC
 * [mirror](https://github.com/mcci-catena/ibm-lmic) of (probably) v.1.6...
 * [Archive.org](https://web.archive.org/web/20161130180441/http://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html) mirror of the final version of the lmic website, including nonsense Forrester estimates about 22 *billion* devices in 2020 blabla. (2016-11-30)
 
