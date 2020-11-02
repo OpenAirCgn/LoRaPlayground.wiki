@@ -19,6 +19,7 @@ LMIC is "LoRaWAN MAC in C", abandonware by IBM. Some mirrors:
 ## Weirdos
 * [Adafruit Python](https://github.com/adafruit/Adafruit_CircuitPython_RFM9x/blob/master/adafruit_rfm9x.py)
 * [node.js](https://github.com/sandeepmistry/node-sx127x)
+* [application layer only implementation](https://github.com/lobaro/util-lorawan-packets)
 
 # Further Reading
 
