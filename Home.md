@@ -18,6 +18,7 @@ LMIC is "LoRaWAN MAC in C", abandonware by IBM. Some mirrors:
 * [Archive.org](https://web.archive.org/web/20161130180441/http://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html) mirror of the final version of the lmic website, including nonsense Forrester estimates about 22 *billion* devices in 2020 blabla. (2016-11-30)
 
 ## Weirdos
+* [Radiohead](http://airspayce.com/mikem/arduino/RadioHead/) Hard to google library for general purpose radio stuff (including drivers for SX127x/RFM95 ... no repo unfortunately
 * [Adafruit Python](https://github.com/adafruit/Adafruit_CircuitPython_RFM9x/blob/master/adafruit_rfm9x.py)
 * [node.js](https://github.com/sandeepmistry/node-sx127x)
 * [application layer only implementation](https://github.com/lobaro/util-lorawan-packets)
